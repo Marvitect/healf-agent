@@ -6,6 +6,27 @@ Built as a case study for Healf's AI Transformation team.
 
 ---
 
+## Demo
+
+The agent runs as a chat interface. Enter a Healf product URL, then ask questions in plain English.
+
+![Landing page](screenshots/01-landing.png)
+
+### Factual lookup
+![Vitamin D query](screenshots/05-vitamin-d-query.png)
+
+### Open-ended evaluation
+![Page improvements](screenshots/04-page-improvements.png)
+
+### Input validation
+Non-Healf URLs are rejected before any tools run.
+
+![URL validation](screenshots/02-url-validation.png)
+
+See [`examples/example_outputs.md`](examples/example_outputs.md) for full verbatim outputs.
+
+---
+
 ## The thesis
 
 The agent doesn't know what "good" looks like. It learns it from Healf's own best-performing pages.
